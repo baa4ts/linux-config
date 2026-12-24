@@ -14,7 +14,7 @@ fi
 
 clear
 echo " - - - - - - Automatic setup - - - - - - "
-printf "\n - Login screen: greetd + tuigreet\n - Terminal: Kitty + wallpaper + colors\n - RAM: zram-tools\n - Remove: LibreOffice + printing\n - Reboot at the end\n\n"
+printf "\n - Tools: git + GitHub CLI\n - Login screen: greetd + tuigreet\n - Terminal: Kitty + wallpaper + colors\n - RAM: zram-tools\n - Remove: LibreOffice + printing\n - Reboot at the end\n\n"
 
 for ((i = 9; i > 0; i--)); do
     echo -ne "\rStarting in $i "
@@ -25,6 +25,11 @@ clear
 printf "# Update system\n"
 apt update && apt upgrade -y
 sleep 2
+
+clear
+printf "# Install git and GitHub CLI\n"
+apt install -y git gh
+sleep 1
 
 clear
 printf "# Setup zram\n"
@@ -70,7 +75,8 @@ apt autoremove --purge -y
 apt clean
 sleep 1
 
-printf "\nDone. Press Ctrl+C to cancel reboot\n"
+printf "\nDone. After reboot run: gh auth login\n"
+printf "Press Ctrl+C to cancel reboot\n"
 for ((i = 10; i > 0; i--)); do
     echo -ne "\rRebooting in $i  "
     sleep 1

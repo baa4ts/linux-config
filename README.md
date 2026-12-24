@@ -2,12 +2,21 @@
 
 Automatic setup for Debian 13 with Xfce.
 
+## Terminal
+
+<img src="images/terminal.jpg" alt="Terminal" width="300">
+
+## Desktop
+
+<img src="images/wallpaper.jpg" alt="Desktop" width="300">
+
 ## What it does
 
 - Updates the system
+- Installs git and GitHub CLI
 - Sets up zram (zstd, 50%) and swappiness
 - Enables TRIM for SSD
-- Installs Kitty with background image and Tokyo Night style colors
+- Installs Kitty with background image and colors
 - Changes the desktop wallpaper
 - Removes LibreOffice and printing (CUPS)
 - Replaces LightDM with greetd + tuigreet
@@ -19,23 +28,18 @@ Run it from a terminal inside Xfce:
 
 ```bash
 sudo apt install -y git
-git clone https://github.com/baa4ts/linux-config
+git clone https://github.com/baa4ts/linux-configu
 cd linux-configu
 sudo bash install.sh
 ```
 
-## Files
+After reboot, log in to GitHub:
 
-```
-linux-configu/
-├── install.sh
-└── images/
-    ├── wallpaper.jpg
-    └── terminal.jpg
+```bash
+gh auth login
 ```
 
 ## Warning
 
 - It removes packages without asking and reboots at the end.
 - Save your work before you run it.
-- LightDM stays installed but disabled.
