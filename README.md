@@ -4,7 +4,7 @@ Automatic setup for Debian 13 with Xfce.
 
 ## Terminal
 
-<img src="images/terminal.jpg" alt="Terminal" width="300">
+<img src="images/terminal.png" alt="Terminal" width="300">
 
 ## Desktop
 
