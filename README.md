@@ -2,14 +2,6 @@
 
 Automatic setup for Debian 13 with Xfce.
 
-## Terminal
-
-<img src="images/terminal.png" alt="Terminal" width="300">
-
-## Desktop
-
-<img src="images/wallpaper.jpg" alt="Desktop" width="300">
-
 ## What it does
 
 - Updates the system
@@ -21,6 +13,14 @@ Automatic setup for Debian 13 with Xfce.
 - Removes LibreOffice and printing (CUPS)
 - Replaces LightDM with greetd + tuigreet
 - Cleans unused packages and reboots
+
+## Terminal
+
+<img src="images/term-preview.png" alt="Terminal" width="300">
+
+## Desktop
+
+<img src="images/wallpaper.jpg" alt="Desktop" width="300">
 
 ## Usage
 
